@@ -1,9 +1,9 @@
-* Target Task
+# Target Task
 
-* Installation
+# Installation
 
-*Implemented Strategies
+# Implemented Strategies
 
-* Included Datasets
+# Included Datasets
 
-* Quick Start
+# Quick Start
